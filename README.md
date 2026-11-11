@@ -22,4 +22,4 @@ Estudiante de 3.er año de **Ingeniería en Sistemas y Redes Informáticas** en 
 ## 📫 Contacto
 
 - LinkedIn: [link](https://www.linkedin.com/in/TU-PERFIL)
-- Correo: tu.correo.profesional@ejemplo.com
+- Correo: ludwinsaulromero@gmail.com 
