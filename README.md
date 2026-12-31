@@ -21,5 +21,5 @@ Estudiante de 3.er año de **Ingeniería en Sistemas y Redes Informáticas** en 
 
 ## 📫 Contacto
 
-- LinkedIn: [link](https://www.linkedin.com/in/TU-PERFIL)
+- LinkedIn: [ludwin-vasquez](https://www.linkedin.com/in/ludwin-vasquez)
 - Correo: ludwinsaulromero@gmail.com 
