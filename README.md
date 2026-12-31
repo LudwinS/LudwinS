@@ -10,6 +10,7 @@ Estudiante de 3.er año de **Ingeniería en Sistemas y Redes Informáticas** en 
 |---|---|---|
 | [**IronLink**](https://github.com/LudwinS/ironlink) | Plataforma de colaboración en tiempo real: espacios de trabajo, chat, reuniones y videollamadas P2P. Fui **Scrum Master y líder de backend** en un equipo de 7. | Rust · Axum · PostgreSQL · Flutter · WebRTC |
 | [**VoltIA**](https://github.com/LudwinS/voltia) | Monitor de consumo eléctrico con ESP32, dashboard en la nube, alertas por Telegram y un Random Forest que reconoce el aparato que consume. | MicroPython · MQTT · Adafruit IO · scikit-learn |
+| [**FireCal**](https://github.com/LudwinS/firecal-space-apps-2026) | Calendario de quemas de Centroamérica para NASA Space Apps 2026. Me encargué de la arquitectura, los datos, el backend y el despliegue, en un equipo de 4. | Python · FastAPI · React · Docker |
 
 ## 🛠️ Tecnologías
 
